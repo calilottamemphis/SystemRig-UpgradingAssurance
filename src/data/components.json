@@ -1,0 +1,99 @@
+{
+  "cpus": [
+    { "id": "cpu-001", "brand": "Intel", "model": "Core i9-14900K", "socket": "LGA1700", "cores": 24, "tdp": 125, "tier": 5 },
+    { "id": "cpu-002", "brand": "Intel", "model": "Core i7-14700K", "socket": "LGA1700", "cores": 20, "tdp": 125, "tier": 4 },
+    { "id": "cpu-003", "brand": "Intel", "model": "Core i5-14600K", "socket": "LGA1700", "cores": 14, "tdp": 125, "tier": 3 },
+    { "id": "cpu-004", "brand": "Intel", "model": "Core i5-13600K", "socket": "LGA1700", "cores": 14, "tdp": 125, "tier": 3 },
+    { "id": "cpu-005", "brand": "Intel", "model": "Core i5-12400", "socket": "LGA1700", "cores": 6, "tdp": 65, "tier": 2 },
+    { "id": "cpu-006", "brand": "Intel", "model": "Core i3-12100", "socket": "LGA1700", "cores": 4, "tdp": 60, "tier": 1 },
+    { "id": "cpu-007", "brand": "AMD", "model": "Ryzen 9 7950X", "socket": "AM5", "cores": 16, "tdp": 170, "tier": 5 },
+    { "id": "cpu-008", "brand": "AMD", "model": "Ryzen 9 7900X", "socket": "AM5", "cores": 12, "tdp": 170, "tier": 4 },
+    { "id": "cpu-009", "brand": "AMD", "model": "Ryzen 7 7700X", "socket": "AM5", "cores": 8, "tdp": 105, "tier": 3 },
+    { "id": "cpu-010", "brand": "AMD", "model": "Ryzen 5 7600X", "socket": "AM5", "cores": 6, "tdp": 105, "tier": 3 },
+    { "id": "cpu-011", "brand": "AMD", "model": "Ryzen 5 5600X", "socket": "AM4", "cores": 6, "tdp": 65, "tier": 2 },
+    { "id": "cpu-012", "brand": "AMD", "model": "Ryzen 5 3600", "socket": "AM4", "cores": 6, "tdp": 65, "tier": 2 },
+    { "id": "cpu-013", "brand": "AMD", "model": "Ryzen 9 5900X", "socket": "AM4", "cores": 12, "tdp": 105, "tier": 4 },
+    { "id": "cpu-014", "brand": "AMD", "model": "Ryzen 7 5800X3D", "socket": "AM4", "cores": 8, "tdp": 105, "tier": 4 }
+  ],
+  "gpus": [
+    { "id": "gpu-001", "brand": "NVIDIA", "model": "RTX 4090", "vram": 24, "tier": 5, "tdp": 450, "pcie": 4 },
+    { "id": "gpu-002", "brand": "NVIDIA", "model": "RTX 4080 Super", "vram": 16, "tier": 4, "tdp": 320, "pcie": 4 },
+    { "id": "gpu-003", "brand": "NVIDIA", "model": "RTX 4070 Ti Super", "vram": 16, "tier": 4, "tdp": 285, "pcie": 4 },
+    { "id": "gpu-004", "brand": "NVIDIA", "model": "RTX 4070 Super", "vram": 12, "tier": 3, "tdp": 220, "pcie": 4 },
+    { "id": "gpu-005", "brand": "NVIDIA", "model": "RTX 4070", "vram": 12, "tier": 3, "tdp": 200, "pcie": 4 },
+    { "id": "gpu-006", "brand": "NVIDIA", "model": "RTX 4060 Ti", "vram": 16, "tier": 3, "tdp": 165, "pcie": 4 },
+    { "id": "gpu-007", "brand": "NVIDIA", "model": "RTX 4060", "vram": 8, "tier": 2, "tdp": 115, "pcie": 4 },
+    { "id": "gpu-008", "brand": "NVIDIA", "model": "RTX 3080", "vram": 10, "tier": 4, "tdp": 320, "pcie": 4 },
+    { "id": "gpu-009", "brand": "NVIDIA", "model": "RTX 3070", "vram": 8, "tier": 3, "tdp": 220, "pcie": 4 },
+    { "id": "gpu-010", "brand": "NVIDIA", "model": "RTX 3060", "vram": 12, "tier": 2, "tdp": 170, "pcie": 4 },
+    { "id": "gpu-011", "brand": "AMD", "model": "RX 7900 XTX", "vram": 24, "tier": 5, "tdp": 355, "pcie": 4 },
+    { "id": "gpu-012", "brand": "AMD", "model": "RX 7900 XT", "vram": 20, "tier": 4, "tdp": 315, "pcie": 4 },
+    { "id": "gpu-013", "brand": "AMD", "model": "RX 7800 XT", "vram": 16, "tier": 3, "tdp": 263, "pcie": 4 },
+    { "id": "gpu-014", "brand": "AMD", "model": "RX 7600", "vram": 8, "tier": 2, "tdp": 165, "pcie": 4 },
+    { "id": "gpu-015", "brand": "AMD", "model": "RX 6700 XT", "vram": 12, "tier": 3, "tdp": 230, "pcie": 4 },
+    { "id": "gpu-016", "brand": "AMD", "model": "RX 6600", "vram": 8, "tier": 2, "tdp": 132, "pcie": 4 }
+  ],
+  "motherboards": [
+    { "id": "mb-001", "brand": "ASUS", "model": "ROG Maximus Z790 Hero", "chipset": "Z790", "socket": "LGA1700", "pcieVersion": 5, "memorySlots": 4, "maxMemory": 128, "ddr5Support": true },
+    { "id": "mb-002", "brand": "MSI", "model": "MAG Z790 Tomahawk WiFi", "chipset": "Z790", "socket": "LGA1700", "pcieVersion": 5, "memorySlots": 4, "maxMemory": 128, "ddr5Support": true },
+    { "id": "mb-003", "brand": "Gigabyte", "model": "B760M DS3H", "chipset": "B760", "socket": "LGA1700", "pcieVersion": 4, "memorySlots": 2, "maxMemory": 64, "ddr5Support": false },
+    { "id": "mb-004", "brand": "ASUS", "model": "ROG Crosshair X670E Hero", "chipset": "X670E", "socket": "AM5", "pcieVersion": 5, "memorySlots": 4, "maxMemory": 128, "ddr5Support": true },
+    { "id": "mb-005", "brand": "MSI", "model": "MAG X670E Tomahawk WiFi", "chipset": "X670E", "socket": "AM5", "pcieVersion": 5, "memorySlots": 4, "maxMemory": 128, "ddr5Support": true },
+    { "id": "mb-006", "brand": "ASRock", "model": "B650M Pro RS", "chipset": "B650", "socket": "AM5", "pcieVersion": 4, "memorySlots": 4, "maxMemory": 128, "ddr5Support": true },
+    { "id": "mb-007", "brand": "ASUS", "model": "ROG Strix B550-F", "chipset": "B550", "socket": "AM4", "pcieVersion": 4, "memorySlots": 4, "maxMemory": 128, "ddr5Support": false },
+    { "id": "mb-008", "brand": "MSI", "model": "MAG B550 Tomahawk", "chipset": "B550", "socket": "AM4", "pcieVersion": 4, "memorySlots": 4, "maxMemory": 128, "ddr5Support": false },
+    { "id": "mb-009", "brand": "Gigabyte", "model": "B450M DS3H", "chipset": "B450", "socket": "AM4", "pcieVersion": 3, "memorySlots": 4, "maxMemory": 64, "ddr5Support": false },
+    { "id": "mb-010", "brand": "MSI", "model": "B350M Gaming Pro", "chipset": "B350", "socket": "AM4", "pcieVersion": 3, "memorySlots": 4, "maxMemory": 64, "ddr5Support": false }
+  ],
+  "rams": [
+    { "id": "ram-001", "brand": "G.Skill", "model": "Trident Z5 RGB", "capacity": 32, "speed": 6000, "type": "DDR5" },
+    { "id": "ram-002", "brand": "Corsair", "model": "Vengeance DDR5", "capacity": 32, "speed": 5600, "type": "DDR5" },
+    { "id": "ram-003", "brand": "Kingston", "model": "Fury Beast DDR5", "capacity": 32, "speed": 5200, "type": "DDR5" },
+    { "id": "ram-004", "brand": "G.Skill", "model": "Trident Z Neo", "capacity": 32, "speed": 3600, "type": "DDR4" },
+    { "id": "ram-005", "brand": "Corsair", "model": "Vengeance LPX", "capacity": 16, "speed": 3200, "type": "DDR4" },
+    { "id": "ram-006", "brand": "Kingston", "model": "HyperX Fury", "capacity": 16, "speed": 2666, "type": "DDR4" },
+    { "id": "ram-007", "brand": "Crucial", "model": "Ballistix", "capacity": 8, "speed": 3200, "type": "DDR4" },
+    { "id": "ram-008", "brand": "Team", "model": "T-Force Vulcan", "capacity": 64, "speed": 3600, "type": "DDR4" },
+    { "id": "ram-009", "brand": "G.Skill", "model": "Trident Z5 RGB", "capacity": 64, "speed": 6000, "type": "DDR5" }
+  ],
+  "storages": [
+    { "id": "sto-001", "brand": "Samsung", "model": "990 Pro", "capacity": 2000, "type": "NVMe SSD", "interface": "PCIe 4.0 x4", "readSpeed": 7450, "writeSpeed": 6900 },
+    { "id": "sto-002", "brand": "WD", "model": "Black SN850X", "capacity": 2000, "type": "NVMe SSD", "interface": "PCIe 4.0 x4", "readSpeed": 7300, "writeSpeed": 6600 },
+    { "id": "sto-003", "brand": "Seagate", "model": "FireCuda 530", "capacity": 2000, "type": "NVMe SSD", "interface": "PCIe 4.0 x4", "readSpeed": 7300, "writeSpeed": 6900 },
+    { "id": "sto-004", "brand": "Samsung", "model": "870 EVO", "capacity": 2000, "type": "SATA SSD", "interface": "SATA III", "readSpeed": 560, "writeSpeed": 530 },
+    { "id": "sto-005", "brand": "Crucial", "model": "MX500", "capacity": 1000, "type": "SATA SSD", "interface": "SATA III", "readSpeed": 560, "writeSpeed": 510 },
+    { "id": "sto-006", "brand": "Seagate", "model": "Barracuda", "capacity": 4000, "type": "HDD", "interface": "SATA III", "readSpeed": 190, "writeSpeed": 190 },
+    { "id": "sto-007", "brand": "WD", "model": "Blue", "capacity": 2000, "type": "HDD", "interface": "SATA III", "readSpeed": 150, "writeSpeed": 150 },
+    { "id": "sto-008", "brand": "Samsung", "model": "980", "capacity": 1000, "type": "NVMe SSD", "interface": "PCIe 3.0 x4", "readSpeed": 3500, "writeSpeed": 3000 }
+  ],
+  "psus": [
+    { "id": "psu-001", "brand": "Corsair", "model": "RM1000x", "wattage": 1000, "efficiency": "80+ Gold" },
+    { "id": "psu-002", "brand": "Seasonic", "model": "Focus GX-850", "wattage": 850, "efficiency": "80+ Gold" },
+    { "id": "psu-003", "brand": "EVGA", "model": "SuperNOVA 850 G6", "wattage": 850, "efficiency": "80+ Gold" },
+    { "id": "psu-004", "brand": "be quiet!", "model": "Dark Power 13 750W", "wattage": 750, "efficiency": "80+ Titanium" },
+    { "id": "psu-005", "brand": "Corsair", "model": "CX650M", "wattage": 650, "efficiency": "80+ Bronze" },
+    { "id": "psu-006", "brand": "EVGA", "model": "600 BR", "wattage": 600, "efficiency": "80+ Bronze" },
+    { "id": "psu-007", "brand": "Thermaltake", "model": "Smart 500W", "wattage": 500, "efficiency": "80+ White" },
+    { "id": "psu-008", "brand": "Seasonic", "model": "Focus GX-1000", "wattage": 1000, "efficiency": "80+ Gold" }
+  ],
+  "monitors": [
+    { "id": "mon-001", "brand": "LG", "model": "27GP950-B", "resolution": "4K", "refreshRate": 144, "adaptiveSync": "G-Sync Compatible" },
+    { "id": "mon-002", "brand": "Samsung", "model": "Odyssey G7", "resolution": "1440p", "refreshRate": 240, "adaptiveSync": "G-Sync Compatible" },
+    { "id": "mon-003", "brand": "AOC", "model": "CQ27G2", "resolution": "1440p", "refreshRate": 144, "adaptiveSync": "FreeSync Premium" },
+    { "id": "mon-004", "brand": "ASUS", "model": "ROG Swift PG259QN", "resolution": "1080p", "refreshRate": 360, "adaptiveSync": "G-Sync" },
+    { "id": "mon-005", "brand": "BenQ", "model": "EW2480", "resolution": "1080p", "refreshRate": 75, "adaptiveSync": "FreeSync" },
+    { "id": "mon-006", "brand": "Dell", "model": "U2722D", "resolution": "1440p", "refreshRate": 60, "adaptiveSync": "None" },
+    { "id": "mon-007", "brand": "LG", "model": "27UK850-W", "resolution": "4K", "refreshRate": 60, "adaptiveSync": "FreeSync" },
+    { "id": "mon-008", "brand": "Acer", "model": "Predator X27", "resolution": "4K", "refreshRate": 144, "adaptiveSync": "G-Sync" }
+  ],
+  "coolers": [
+    { "id": "cool-001", "brand": "Noctua", "model": "NH-D15", "type": "Air", "tdpCapacity": 250 },
+    { "id": "cool-002", "brand": "be quiet!", "model": "Dark Rock Pro 4", "type": "Air", "tdpCapacity": 250 },
+    { "id": "cool-003", "brand": "Corsair", "model": "H150i Elite", "type": "Liquid (360mm)", "tdpCapacity": 300 },
+    { "id": "cool-004", "brand": "NZXT", "model": "Kraken X63", "type": "Liquid (280mm)", "tdpCapacity": 280 },
+    { "id": "cool-005", "brand": "Cooler Master", "model": "Hyper 212", "type": "Air", "tdpCapacity": 150 },
+    { "id": "cool-006", "brand": "Intel/AMD", "model": "Stock Cooler", "type": "Air", "tdpCapacity": 65 },
+    { "id": "cool-007", "brand": "Arctic", "model": "Liquid Freezer II 360", "type": "Liquid (360mm)", "tdpCapacity": 300 },
+    { "id": "cool-008", "brand": "DeepCool", "model": "AK620", "type": "Air", "tdpCapacity": 260 }
+  ]
+}

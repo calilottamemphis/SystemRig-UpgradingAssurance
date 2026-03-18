@@ -1,0 +1,79 @@
+{
+  "socketCompatibility": {
+    "LGA1700": ["LGA1700"],
+    "AM5": ["AM5"],
+    "AM4": ["AM4"]
+  },
+  "memoryCompatibility": {
+    "DDR5": ["Z790", "Z690", "X670E", "X670", "B650E", "B650"],
+    "DDR4": ["Z590", "B560", "H570", "B550", "X570", "B450", "X470", "B350", "X370"]
+  },
+  "psuwattageRequirements": {
+    "tier1": { "minWatts": 400, "recommendedWatts": 500 },
+    "tier2": { "minWatts": 500, "recommendedWatts": 650 },
+    "tier3": { "minWatts": 650, "recommendedWatts": 750 },
+    "tier4": { "minWatts": 750, "recommendedWatts": 850 },
+    "tier5": { "minWatts": 850, "recommendedWatts": 1000 }
+  },
+  "resolutionGpuTier": {
+    "1080p": { "min": 2, "recommended": 2 },
+    "1440p": { "min": 2, "recommended": 3 },
+    "4K": { "min": 3, "recommended": 4 }
+  },
+  "vramRequirements": {
+    "1080p_gaming": 8,
+    "1440p_gaming": 10,
+    "4k_gaming": 12,
+    "ai_ml": 16,
+    "content_creation": 12,
+    "general": 4
+  },
+  "cpuBottleneckThreshold": 1.5,
+  "upgradeRecommendations": {
+    "cpu_bottleneck": {
+      "priority": "high",
+      "reason": "CPU is significantly limiting GPU performance",
+      "targets": ["tier+2", "tier+1"]
+    },
+    "gpu_bottleneck": {
+      "priority": "high",
+      "reason": "GPU is the primary performance limiter for your target resolution/FPS",
+      "targets": ["tier+1", "tier+2"]
+    },
+    "ram_capacity": {
+      "priority": "medium",
+      "reason": "Insufficient RAM for your workload may cause slowdowns and swapping",
+      "targets": ["16GB", "32GB", "64GB"]
+    },
+    "ram_speed": {
+      "priority": "low",
+      "reason": "Faster RAM can improve performance, especially on AMD platforms",
+      "targets": ["3600MHz", "6000MHz"]
+    },
+    "storage_hdd_boot": {
+      "priority": "high",
+      "reason": "HDD as boot drive significantly slows boot and load times",
+      "targets": ["NVMe SSD", "SATA SSD"]
+    },
+    "storage_nvme": {
+      "priority": "medium",
+      "reason": "NVMe SSD offers significantly faster loading than SATA",
+      "targets": ["PCIe 4.0 NVMe"]
+    },
+    "psu_headroom": {
+      "priority": "high",
+      "reason": "PSU is near or over capacity — risk of instability or hardware damage",
+      "targets": ["750W", "850W", "1000W"]
+    },
+    "monitor_mismatch": {
+      "priority": "medium",
+      "reason": "Your GPU is capable of much higher frame rates than your monitor supports",
+      "targets": ["1440p 144Hz", "4K 144Hz"]
+    },
+    "cooling_inadequate": {
+      "priority": "high",
+      "reason": "Cooler TDP capacity is insufficient for your CPU, risking thermal throttling",
+      "targets": ["Noctua NH-D15", "Corsair H150i", "Arctic Freezer II 360"]
+    }
+  }
+}
